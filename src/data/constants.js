@@ -10,16 +10,16 @@ export const Bio = {
     "Doing R & D",
     "a Content Writer",
   ],
-  image: "mohamedbahirhussain.jpeg",
+  image: "mohamedbahirhussain.jpg",
   description:
     "I'm passionate about distributed systems, fintech, healthcare, e-commerce, and more, with a keen interest in integrating AI to drive innovation. I'm deeply engaged with emerging technologies like AI, machine learning, and big data analytics. Continuously exploring and expanding my knowledge in these areas excites me. Let's connect and collaborate on tech discussions or projects!",
   github: "https://github.com/mohamedbahirhussain",
   resume:
-    "https://drive.google.com/uc?export=download&id=15dwEPfMrMMjBlkqG_aex6-_g7VY9FALm",
+    "https://drive.google.com/uc?export=download&id=1PO6BSZcTRm_rpNZK6C7NmvhVAgr16izT",
   experiences:
     "https://drive.google.com/uc?export=download&id=1ojQVT1WfSFTmYOQQi-4VaDylM_JXE1YN",
   sce:
-    "https://drive.google.com/uc?export=download&id=1546z4uaAf7gw8ZE0QeBAWtE-YYO-67Ik",
+    "https://drive.google.com/uc?export=download&id=161ZN5EQ9njz81bmZt2yw5OlDGYqSUhQq",
   linkedin: "https://www.linkedin.com/in/mohamedbahirhussain/",
   twitter: "https://x.com/bahirhussain1",
   insta: "https://www.instagram.com/bahir_hussain_thaj/",
