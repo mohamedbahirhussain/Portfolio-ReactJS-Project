@@ -12,7 +12,7 @@ export const Bio = {
   ],
   image: "mohamedbahirhussain.jpg",
   description:
-    "I'm passionate about distributed systems, fintech, healthcare, e-commerce, and more, with a keen interest in integrating AI to drive innovation. I'm deeply engaged with emerging technologies like AI, machine learning, and big data analytics. Continuously exploring and expanding my knowledge in these areas excites me. Let's connect and collaborate on tech discussions or projects!",
+    "I'm a Software Engineering professional with hands-on experience in database management, SQL development, data analytics, API development, and system integration, particularly within retail and business operations environments. Currently building practical solutions focused on retail inventory management, backend systems, database optimization, API integrations, and business process automation. Passionate about microservices, cloud technologies, big data, and AI-driven innovation.",
   github: "https://github.com/mohamedbahirhussain",
   resume:
     "https://drive.google.com/uc?export=download&id=1PO6BSZcTRm_rpNZK6C7NmvhVAgr16izT",
